@@ -35,6 +35,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1665-minimum-initial-energy-to-finish-tasks](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1665-minimum-initial-energy-to-finish-tasks) |
 | [1882-process-tasks-using-servers](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -177,6 +178,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/RajAstha1/Leetcode_Practice/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/RajAstha1/Leetcode_Practice/tree/master/0322-coin-change) |
 | [1267-count-servers-that-communicate](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Knapsack Problem
 |  |
@@ -398,6 +400,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -406,6 +409,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
