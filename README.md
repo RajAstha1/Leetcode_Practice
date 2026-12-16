@@ -60,6 +60,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3886-sum-of-sortable-integers) |
@@ -104,6 +105,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
 |  |
