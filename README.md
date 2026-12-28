@@ -70,6 +70,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -286,6 +287,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RajAstha1/Leetcode_Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
