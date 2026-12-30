@@ -37,6 +37,7 @@
 | [1882-process-tasks-using-servers](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -163,6 +164,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -274,6 +276,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/RajAstha1/Leetcode_Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/RajAstha1/Leetcode_Practice/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/RajAstha1/Leetcode_Practice/tree/master/0645-set-mismatch) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2747-count-zero-request-servers](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -446,6 +449,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/RajAstha1/Leetcode_Practice/tree/master/1267-count-servers-that-communicate) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RajAstha1/Leetcode_Practice/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Ordered Set
 |  |
 | ------- |
